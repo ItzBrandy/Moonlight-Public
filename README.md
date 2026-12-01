@@ -63,4 +63,4 @@ I’m adding companions, instance backends, English content and more tools for l
 - Party reinforcement: the next ally can attack the replacement after the previous mob is defeated.
 - Battle hover icons respect their enabled setting when the game folder is moved.
 
-I’m keeping maintenance on while I check the update on LIVE. I’ll reopen the server manually.
+I’ll announce maintenance windows and reopening times separately. Run Moonlight Patcher before logging in so your client matches the server.
