@@ -1,39 +1,66 @@
 # Wonderland Moonlight
 
-Current update: **0.61** (client version **0.61.0**).
+Current update: **0.80.2** (client version **0.80.2**).
 
-[Download the full game ZIP](https://github.com/ItzBrandy/Moonlight-Public/releases/download/moonlight-client-v0.61.0/Moonlight-Client.zip) | [Read the update log](https://github.com/ItzBrandy/Moonlight-Public/releases/tag/moonlight-client-v0.61.0) | [Small installer](https://github.com/ItzBrandy/Moonlight-Public/releases/download/moonlight-client-v0.61.0/Moonlight-Installer.exe)
+[Download the installer](https://github.com/ItzBrandy/Moonlight-Public/releases/latest/download/Moonlight-Installer.exe) | [Read the update log](https://github.com/ItzBrandy/Moonlight-Public/releases/tag/moonlight-client-v0.80.2) | [All release downloads](https://github.com/ItzBrandy/Moonlight-Public/releases/latest)
 
 ## Install, update, and play
 
-1. Download the full ZIP and choose **Extract All**, or run the small installer.
-2. Close your Moonlight game windows, then run **Moonlight Patcher.exe** to finish updating.
-3. Open **aLogin-English.exe** to play. The server connection is already configured.
+1. **New players:** download and run **Moonlight-Installer.exe**. It downloads and installs the complete current game.
+2. **Existing players:** close your game windows and run **Moonlight Patcher.exe** in your existing game folder.
+3. After updating, open **Moonlight Play.exe** or **aLogin-English.exe** to play. The server connection is already configured.
 
-Existing players can update through Moonlight Patcher. If an older patcher cannot update, run the small installer into the existing game folder once. Player settings are preserved.
+The update patch from 0.80.1 is approximately **63.3 MB**. The installed game folder grows by approximately **64.6 MB**. The complete download is approximately **1.07 GB**; existing players do not need to download it again when their patcher can use the incremental update.
 
-The ZIP is the full client. The `.pak` and JSON files are updater assets. `moonlight-0.61.0-from-0.60.26.pak` is an incremental patch for 0.60.26, not a full installation. Use the published SHA256SUMS.txt or ZIP checksum to verify downloads.
+The `.pak` and JSON files are installer/updater assets, **not ZIP files to extract manually**. Use the installer or patcher. Checksums are published in [SHA256SUMS.txt](https://github.com/ItzBrandy/Moonlight-Public/releases/latest/download/SHA256SUMS.txt).
+
+If an older patcher reports **Not a managed player file: MoonlightSakuraSkills.dll**, close the game and patcher, extract the [updater repair ZIP](https://github.com/ItzBrandy/Moonlight-Public/releases/download/moonlight-client-v0.80.1/Moonlight-Updater-Repair.zip) into your existing game folder, replace its three EXE files, then run **Moonlight Patcher.exe** again. New installations already include the corrected updater.
+
+During maintenance you can download and install the update, but ordinary player logins remain closed until I reopen the server.
 
 ## Create an account
 
-Enter an unused account name beginning with **LD00** and choose a password, then select **Create Char**. The first-character wizard sets a new login password and a separate deletion code. Keep both; use the new password on later logins.
+Choose an unused account username and password on the login screen, then create your character. Keep your login password and character deletion code private.
 
-## Update log
+## Moonlight Update 0.80.2
 
-Moonlight 0.61
+I’m adding companions, instance backends, English content and more tools for live debugging, alongside battle, quest, crafting and alchemy fixes.
 
-I've rolled the latest fixes and additions into one update. Here's what you'll actually see in game:
+- Poison feedback and settlement.
+- Party queued-walking protection.
+- Stat preview refresh and heartbeat fixes.
+- Immediate companion reclaim hiding.
+- NPC interaction protection during map loading.
+- Quest branch preflight to prevent partial effects.
+- Completed quest marker removal.
+- Three secondary Prop Clerk storage routes.
+- Actor-scoped conversation wandering.
+- Enemy combos: same target and inclusive 100-SPD rule.
+- Solo/party monster gold and balance updates.
+- Rocco companion.
+- Betty companion.
+- Shared Daniel/Rocco/Betty skill progression.
+- Rounds dialogue, fight-start and healing-delay repairs.
+- Sakura Petal Seal: attackable targets, disappearing-mob repair, petal icon, sealed idle and expiry recovery.
+- Backend for the five selected instances.
+- Instance timers, objective counters and completion/cleanup messages.
+- Repeat instance runs, with completion rewards once per character daily; normal battle gains remain enabled.
+- English instance names and descriptions.
+- English dialogue and map-name files included in the update.
+- Quests enabled by default; explicit broken-event blocks remain and unsupported commands are refused.
+- Detailed quest reward logging.
+- Pet Editor Capturable display follows the game data.
+- Stale manufacturing material selections reconciled against exact recipe costs.
+- Placed Turf accepted as a crafting ingredient.
+- Full inventory refresh after crafting.
+- All 795 manufacturing recipes verified through engine routes. This does not claim every furniture function has completed native gameplay testing.
+- Alchemy output blocklist and broader data-driven results.
+- Critical gear cannot be crafted; critical-stone/spar insertion remains available.
+- Manufacturing pause/resume, progress and request-logging repairs.
+- Give Items to Player: select a player, item and quantity in the admin tool.
+- Team-chat messages echo back to the sender.
+- Goddess Skill entrance: location interactions no longer incorrectly stop as blocked arrival events.
+- Party reinforcement: the next ally can attack the replacement after the previous mob is defeated.
+- Battle hover icons respect their enabled setting when the game folder is moved.
 
-- Battles: watch and leave fights, join open battles with available player slots, and bring your companions along. Joining characters wait until the next round to act.
-- Tents: enter other players' nearby tents without needing a party, use saved Storage Room inventory, and discard items through the recycling bucket. Fixed repeated tent creation and improved entering/leaving.
-- Crafting: improved recipe requests, tool attachments, timers, and collecting saved crafting jobs.
-- Friends and chat: fixed online status, friend requests, whispers, and sending mail. The mailbox shows recent messages first.
-- Shops: fixed buying/selling through the original shop screens, including stack sales. Shop stock and prices can now refresh in game. Fixed the broken Mall display; Mall stock is still empty.
-- Food: HP/SP food can be eaten even when you're full, with recovery staying capped.
-- English: more translated menus, toolbar buttons, return-point options, and item-use messages. Cleaned up map coordinates and renamed Deep Jungle, Fog Forest, and Ghostdom.
-- Quests: fixed saved completion flags and repeated scenes, including Sasha's doorway sequence. Holy Village donation and supported recruitment exchanges retain their rewards and progress. Pig Nightmare awards its Star on a new completion.
-- World and companions: improved roaming encounters, party battle HP/SP sync, companion controls, and heavy-item speed penalties. Removed Noa from Kelan.
-
-Run Moonlight Patcher before logging in so your client matches the server.
-
-Still being worked on: general alchemy/spar compounding, Prism Orb element changes, the post-rebirth level cap, and remaining quest/animation issues. This update does not complete every quest or translate every screen.
+I’m keeping maintenance on while I check the update on LIVE. I’ll reopen the server manually.
